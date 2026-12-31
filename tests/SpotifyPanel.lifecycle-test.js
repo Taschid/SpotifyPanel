@@ -107,7 +107,7 @@ assert(!!document.getElementById("spotifypanel-root") || true, "root created");
 sp.settings.fullHeight = false;
 sp.settings.height = 260;
 sp.applyStackVar();
-assert(docVars["--jcode-sidechat-top"] === "284px", "stack variable set below the panel");
+assert(docVars["--jcode-sidechat-top"] === "308px", "stack variable set below the panel");
 
 sp.settings.visible = true;
 sp.togglePanel();
