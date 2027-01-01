@@ -1,6 +1,6 @@
 /**
  * @name SpotifyPanel
- * @description Docked Spotify controller panel for Discord, styled natively for system24.
+ * @description Control Spotify right inside Discord — browse your library, manage your queue, switch devices, and send tracks to music bots.
  * @version 2.0.0
  * @author Taschid
  * @authorId 0
